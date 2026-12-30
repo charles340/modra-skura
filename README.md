@@ -51,6 +51,12 @@ To drop a language, remove it from `locales` in `src/config/site.ts`, delete its
 
 If the site is served from a sub-folder, set `BASE_PATH` for the build: `BASE_PATH=/folder npm run build`, or in PowerShell `$env:BASE_PATH='/folder'; npm run build`.
 
+## Hosting
+
+The demo is on GitHub Pages at https://charles340.github.io/modra-skura/. The workflow in `.github/workflows/deploy.yml` builds the site and publishes it after every push to `main`. Pages serves a project from a sub-folder, so the workflow sets `BASE_PATH` to the repository name.
+
+A client site on its own domain does not need `BASE_PATH`. Any static host will do: the build command is `npm run build` and the folder to publish is `out`.
+
 ## How a few things work
 
 The enquiry form sends nothing by itself. It checks the dates against the seasons and minimum stays in the config and the number of guests against the apartment, then opens the visitor's email program or WhatsApp with the message written.

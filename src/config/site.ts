@@ -185,7 +185,7 @@ type Site = {
 
 export const site = {
   name: 'Modra škura',
-  url: 'https://modra-skura.example',
+  url: 'https://charles340.github.io/modra-skura',
   demo: true,
   noindex: true,
   privacyReviewed: false,
