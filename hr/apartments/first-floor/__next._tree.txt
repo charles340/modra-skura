@@ -1,0 +1,7 @@
+:HL["/modra-skura/_next/static/chunks/1jdu62jh56gc2.css","style"]
+:HC["/",""]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"first-floor","s":[]},"h":131168,"c":"$Q4"}]]
+2:[["children",{"s":"apartments","h":262240,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"hr","s":[]},"h":393328,"c":"$Q2"}]]
+0:{"b":"fxwljZcTe2qrzeScQh4W4","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
