@@ -1,1 +1,53 @@
 @import 'tailwindcss';
+@import './fonts.css';
+@import './theme.css';
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background: var(--color-stone);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-size: var(--text-base);
+    line-height: var(--text-base--line-height);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  a {
+    text-underline-offset: 0.25em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus, var(--color-paint));
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  /* The slats of a shutter. Used beside the main photo and as a thin rule. */
+  .slats {
+    background: repeating-linear-gradient(
+      to bottom,
+      var(--color-paint) 0 10px,
+      var(--color-paint-dark) 10px 12px
+    );
+  }
+
+  /* Put this on blue sections so the focus ring stays visible */
+  .on-paint {
+    --focus: var(--color-sun);
+  }
+}

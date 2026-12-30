@@ -1,0 +1,26 @@
+/*
+  The look of the site. Change the colours and fonts here for a new client;
+  every page picks them up through Tailwind classes such as bg-paint or font-display.
+*/
+
+@theme {
+  --color-*: initial;
+
+  --color-white: #ffffff;
+  --color-stone: #eceae4; /* page background */
+  --color-paper: #f7f6f2; /* cards and form fields */
+  --color-slot: #d9d5ca; /* shown while a photo loads */
+  --color-line: #c9c5ba;
+  --color-ink: #1b2530; /* text */
+  --color-muted: #4b5560; /* secondary text */
+  --color-paint: #24588a; /* the shutter colour: buttons, links, bands */
+  --color-paint-dark: #183e63;
+  --color-sun: #e2b33c; /* the one loud button */
+  --color-error: #a12a1c;
+
+  --font-display: 'Bricolage Grotesque', 'Trebuchet MS', system-ui, sans-serif;
+  --font-body: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-base: 1.0625rem;
+  --text-base--line-height: 1.55;
+}
