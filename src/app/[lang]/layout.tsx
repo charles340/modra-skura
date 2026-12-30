@@ -1,5 +1,7 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
+import { Footer } from '@/components/Footer';
+import { Header } from '@/components/Header';
 import { locales, site } from '@/config/site';
 import { getDictionary } from '@/content';
 import { readLocale, type LocaleParams } from '@/lib/i18n';
@@ -27,10 +29,23 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
 
 export default async function LocaleLayout({ children, params }: LocaleParams & { children: ReactNode }) {
   const locale = await readLocale(params);
+  const t = getDictionary(locale);
 
   return (
     <html lang={locale}>
-      <body>{children}</body>
+      <body className="flex min-h-dvh flex-col">
+        <a
+          href="#content"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-3 focus:top-3 focus:z-10 focus:bg-paper focus:px-4 focus:py-3 focus:font-semibold"
+        >
+          {t.a11y.skipToContent}
+        </a>
+        <Header locale={locale} t={t} />
+        <main id="content" className="flex-1">
+          {children}
+        </main>
+        <Footer locale={locale} t={t} />
+      </body>
     </html>
   );
 }

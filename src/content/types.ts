@@ -7,6 +7,21 @@ export type Dictionary = {
     title: string;
     description: string;
   };
+  nav: {
+    apartments: string;
+    location: string;
+    contact: string;
+    privacy: string;
+  };
+  // Read out by screen readers, not shown on the page
+  a11y: {
+    skipToContent: string;
+    mainNav: string;
+    languages: string;
+  };
+  footer: {
+    demoNote: string;
+  };
   home: {
     place: string;
     title: string;

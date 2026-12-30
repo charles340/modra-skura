@@ -6,6 +6,20 @@ export const hr: Dictionary = {
     description:
       'Tri apartmana za 2, 4 i 6 gostiju u Baški na otoku Krku, 200 metara od plaže. Upit šaljete izravno domaćinima.',
   },
+  nav: {
+    apartments: 'Apartmani',
+    location: 'Lokacija',
+    contact: 'Kontakt',
+    privacy: 'Privatnost',
+  },
+  a11y: {
+    skipToContent: 'Preskoči na sadržaj',
+    mainNav: 'Glavni izbornik',
+    languages: 'Jezik',
+  },
+  footer: {
+    demoNote: 'Demo stranica – nije stvarna tvrtka',
+  },
   home: {
     place: 'Baška, otok Krk',
     title: 'Tri apartmana, 200 metara od mora',

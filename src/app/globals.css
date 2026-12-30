@@ -37,6 +37,18 @@
 }
 
 @layer components {
+  /* Page column: full width on a phone, capped on large screens */
+  .wrap {
+    width: 100%;
+    max-width: 70rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+
+    @media (min-width: 48rem) {
+      padding-inline: 2rem;
+    }
+  }
+
   /* The slats of a shutter. Used beside the main photo and as a thin rule. */
   .slats {
     background: repeating-linear-gradient(
