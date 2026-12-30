@@ -2,7 +2,7 @@
 // Add a key here and TypeScript points at each language that still lacks it.
 
 import type { PhotoId } from '@/config/photos';
-import type { ApartmentId, Place } from '@/config/site';
+import type { Amenity, ApartmentId, BedType, Place, SeasonId } from '@/config/site';
 
 // Word forms that depend on a number. Croatian needs three: 1 gost, 3 gosta, 7 gostiju.
 // English and German leave out `few`.
@@ -46,7 +46,31 @@ export type Dictionary = {
     forGuests: Plural;
     fromPrice: string;
   };
-  apartments: Record<ApartmentId, { name: string; feature: string }>;
+  apartments: Record<ApartmentId, { name: string; feature: string; description: string }>;
+  // Labels on an apartment page. {time} is the check-in or check-out time.
+  apartment: {
+    aboutTitle: string;
+    size: string;
+    guests: string;
+    bedrooms: string;
+    bathrooms: string;
+    beds: string;
+    checkIn: string;
+    checkOut: string;
+    from: string;
+    until: string;
+    amenitiesTitle: string;
+    pricesTitle: string;
+    pricesNote: string;
+    season: string;
+    perNight: string;
+    minStay: string;
+  };
+  gallery: { enlarge: string; previous: string; next: string; close: string };
+  seasons: Record<SeasonId, string>;
+  nights: Plural;
+  beds: Record<BedType, Plural>;
+  amenities: Record<Amenity, string>;
   places: Record<Place, string>;
   // The blue band above the footer
   enquiryBand: { title: string; text: string };

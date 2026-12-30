@@ -16,6 +16,14 @@ export function price(locale: Locale, amount: number) {
   }).format(amount);
 }
 
+// Turns a period from the config into '1. travnja – 31. svibnja'
+export function period(locale: Locale, { from, to }: { from: string; to: string }) {
+  const format = new Intl.DateTimeFormat(localeTags[locale], { day: 'numeric', month: 'long', timeZone: 'UTC' });
+  // The year is not shown, any one will do
+  const date = (monthDay: string) => new Date(`2001-${monthDay}T00:00:00Z`);
+  return `${format.format(date(from))} – ${format.format(date(to))}`;
+}
+
 // 200 -> '200 m', 45000 -> '45 km'
 export function distance(locale: Locale, metres: number) {
   const inKm = metres >= 1000;
