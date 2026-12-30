@@ -71,6 +71,15 @@ export type Dictionary = {
   nights: Plural;
   beds: Record<BedType, Plural>;
   amenities: Record<Amenity, string>;
+  location: {
+    intro: string;
+    distancesTitle: string;
+    // {min} is the walking time in minutes
+    onFoot: string;
+    map: { title: string; note: string; show: string; external: string; frameTitle: string };
+    gettingHereTitle: string;
+    gettingHere: { title: string; text: string }[];
+  };
   places: Record<Place, string>;
   // The blue band above the footer
   enquiryBand: { title: string; text: string };

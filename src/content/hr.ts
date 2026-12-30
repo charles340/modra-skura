@@ -114,6 +114,33 @@ export const hr: Dictionary = {
     bedLinen: 'Posteljina i ručnici',
     cot: 'Dječji krevetić na upit',
   },
+  location: {
+    intro: 'Kuća je u mirnoj ulici iznad središta Baške. Do plaže, pekare i trgovine idete pješice, a auto ostaje u dvorištu.',
+    distancesTitle: 'Udaljenosti',
+    onFoot: '{min} min pješice',
+    map: {
+      title: 'Karta',
+      note: 'Karta se učitava s poslužitelja OpenStreetMapa tek kad je otvorite. Do tada im ova stranica ne šalje ništa.',
+      show: 'Prikaži kartu',
+      external: 'Otvori kartu na OpenStreetMapu',
+      frameTitle: 'Karta Baške s označenom lokacijom',
+    },
+    gettingHereTitle: 'Kako doći',
+    gettingHere: [
+      {
+        title: 'Autom',
+        text: 'Na Krk se dolazi Krčkim mostom, koji se ne naplaćuje. Od mosta do Baške vozite državnom cestom D102 do kraja, oko sat vremena.',
+      },
+      {
+        title: 'Autobusom',
+        text: 'Iz Rijeke do Baške autobusi voze nekoliko puta dnevno. Stanica je nekoliko minuta hoda od kuće.',
+      },
+      {
+        title: 'Zrakoplovom',
+        text: 'Zračna luka Rijeka je na Krku, kod Omišlja. Odande do nas dolazite taksijem ili unajmljenim autom.',
+      },
+    ],
+  },
   places: {
     beach: 'Plaža',
     bakery: 'Pekara',

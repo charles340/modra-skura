@@ -110,6 +110,33 @@ export const de: Dictionary = {
     bedLinen: 'Bettwäsche und Handtücher',
     cot: 'Kinderbett auf Anfrage',
   },
+  location: {
+    intro: 'Das Haus steht in einer ruhigen Straße oberhalb des Zentrums von Baška. Zum Strand, zur Bäckerei und zum Laden gehen Sie zu Fuß, das Auto bleibt im Hof.',
+    distancesTitle: 'Entfernungen',
+    onFoot: '{min} Min. zu Fuß',
+    map: {
+      title: 'Karte',
+      note: 'Die Karte wird erst von den Servern von OpenStreetMap geladen, wenn Sie sie öffnen. Bis dahin sendet diese Seite nichts dorthin.',
+      show: 'Karte anzeigen',
+      external: 'Karte bei OpenStreetMap öffnen',
+      frameTitle: 'Karte von Baška mit markiertem Standort',
+    },
+    gettingHereTitle: 'Anreise',
+    gettingHere: [
+      {
+        title: 'Mit dem Auto',
+        text: 'Auf die Insel Krk kommen Sie über die Krk-Brücke, die mautfrei ist. Von der Brücke fahren Sie auf der Staatsstraße D102 bis zum Ende nach Baška, etwa eine Stunde.',
+      },
+      {
+        title: 'Mit dem Bus',
+        text: 'Von Rijeka fahren mehrmals täglich Busse nach Baška. Die Haltestelle ist wenige Gehminuten vom Haus entfernt.',
+      },
+      {
+        title: 'Mit dem Flugzeug',
+        text: 'Der Flughafen Rijeka liegt auf Krk, bei Omišalj. Von dort kommen Sie mit dem Taxi oder einem Mietwagen zu uns.',
+      },
+    ],
+  },
   places: {
     beach: 'Strand',
     bakery: 'Bäckerei',

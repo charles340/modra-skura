@@ -110,6 +110,33 @@ export const en: Dictionary = {
     bedLinen: 'Bed linen and towels',
     cot: 'Cot on request',
   },
+  location: {
+    intro: 'The house is on a quiet street above the centre of Baška. You walk to the beach, the bakery and the shop, and the car stays in the yard.',
+    distancesTitle: 'Distances',
+    onFoot: '{min} min on foot',
+    map: {
+      title: 'Map',
+      note: 'The map loads from OpenStreetMap servers only when you open it. Until then this page sends them nothing.',
+      show: 'Show the map',
+      external: 'Open the map on OpenStreetMap',
+      frameTitle: 'Map of Baška with the location marked',
+    },
+    gettingHereTitle: 'Getting here',
+    gettingHere: [
+      {
+        title: 'By car',
+        text: 'You reach Krk over the Krk Bridge, which is free of toll. From the bridge, follow state road D102 to its end in Baška, about an hour.',
+      },
+      {
+        title: 'By bus',
+        text: 'Buses run from Rijeka to Baška several times a day. The stop is a few minutes on foot from the house.',
+      },
+      {
+        title: 'By plane',
+        text: 'Rijeka Airport is on Krk, near Omišalj. From there you get to us by taxi or hire car.',
+      },
+    ],
+  },
   places: {
     beach: 'Beach',
     bakery: 'Bakery',
