@@ -176,6 +176,55 @@ export const de: Dictionary = {
       },
     ],
   },
+  privacy: {
+    description: 'Was diese Website aufzeichnet und wie wir mit Anfragen umgehen.',
+    templateNote: 'Vorlage. Dieser Text muss vor der Veröffentlichung für jeden Kunden geprüft und angepasst werden.',
+    updated: 'Letzte Änderung: {date}',
+    sections: [
+      {
+        title: 'Wer Ihre Daten verarbeitet',
+        paragraphs: [
+          'Verantwortlich ist {name}, {address}. Bei Fragen zu personenbezogenen Daten schreiben Sie an {email}.',
+        ],
+      },
+      {
+        title: 'Was die Website aufzeichnet',
+        paragraphs: [
+          'Diese Website verwendet keine Cookies und keine Besucherstatistik. Schriften und Fotos werden vom selben Server geladen wie die Seiten.',
+          'Der Server, auf dem die Website liegt, speichert die IP-Adresse, die Uhrzeit und die Adresse jeder aufgerufenen Seite. Diese Protokolle dienen der Sicherheit und der Fehlerbehebung.',
+        ],
+      },
+      {
+        title: 'Anfragen',
+        paragraphs: [
+          'Das Anfrageformular sendet keine Daten von dieser Website. Es öffnet Ihr E-Mail-Programm oder WhatsApp mit der fertigen Nachricht, die Sie selbst abschicken.',
+          'Wenn Ihre Nachricht bei uns ankommt, haben wir Ihren Namen, Ihre E-Mail-Adresse oder Telefonnummer und das, was Sie geschrieben haben. Wir verwenden diese Daten nur, um Ihnen zu antworten und Ihren Aufenthalt zu vereinbaren. Rechtsgrundlage ist die Vorbereitung eines Vertrags auf Ihre Anfrage (Art. 6 Abs. 1 lit. b der Datenschutz-Grundverordnung).',
+          'Anfragen, aus denen keine Buchung wird, löschen wir nach einem Jahr. WhatsApp ist ein Dienst von Meta, für den dessen eigene Datenschutzbestimmungen gelten.',
+        ],
+      },
+      {
+        title: 'Anmeldung der Gäste',
+        paragraphs: [
+          'Die kroatischen Vorschriften verpflichten uns, jeden Gast im System eVisitor anzumelden. Dafür brauchen wir die Angaben aus Ihrem Personalausweis oder Reisepass. Rechtsgrundlage ist eine gesetzliche Pflicht (Art. 6 Abs. 1 lit. c der Verordnung).',
+        ],
+      },
+      {
+        title: 'Karte',
+        paragraphs: [
+          'Die Karte auf der Seite Lage wird erst geladen, wenn Sie die Schaltfläche drücken. Ihr Browser sendet dann Ihre IP-Adresse an die OpenStreetMap Foundation, die die Karte bereitstellt. Deren Datenschutzerklärung finden Sie unter osmfoundation.org/wiki/Privacy_Policy.',
+        ],
+      },
+      {
+        title: 'Ihre Rechte',
+        paragraphs: [
+          'Sie können Auskunft über Ihre Daten verlangen, sie berichtigen oder löschen lassen, die Verarbeitung einschränken lassen, eine Kopie erhalten und der Verarbeitung widersprechen. Schreiben Sie an {email}.',
+          'Eine Beschwerde können Sie bei der kroatischen Datenschutzbehörde einreichen (azop.hr).',
+        ],
+      },
+    ],
+    photosTitle: 'Fotos',
+    photosNote: 'Die Fotos auf dieser Demo-Website sind Symbolbilder und zeigen keine echte Unterkunft.',
+  },
   places: {
     beach: 'Strand',
     bakery: 'Bäckerei',

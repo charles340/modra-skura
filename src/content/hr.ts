@@ -180,6 +180,55 @@ export const hr: Dictionary = {
       },
     ],
   },
+  privacy: {
+    description: 'Koje podatke ova stranica bilježi i kako postupamo s upitima.',
+    templateNote: 'Predložak. Prije objave ovaj tekst treba pregledati i prilagoditi za svakog klijenta.',
+    updated: 'Zadnja izmjena: {date}',
+    sections: [
+      {
+        title: 'Tko obrađuje podatke',
+        paragraphs: [
+          'Voditelj obrade je {name}, {address}. Za sva pitanja o osobnim podacima pišite na {email}.',
+        ],
+      },
+      {
+        title: 'Što stranica bilježi',
+        paragraphs: [
+          'Ova stranica ne koristi kolačiće ni alate za praćenje posjeta. Fontovi i fotografije učitavaju se s istog poslužitelja kao i stranica.',
+          'Poslužitelj na kojem je stranica smještena bilježi IP adresu, vrijeme i adresu otvorene stranice. Ti zapisi služe za sigurnost i otklanjanje kvarova.',
+        ],
+      },
+      {
+        title: 'Upiti',
+        paragraphs: [
+          'Obrazac za upit ne šalje podatke s ove stranice. On otvara vašu e-poštu ili WhatsApp s gotovom porukom, koju šaljete sami.',
+          'Kad nam poruka stigne, imamo vaše ime, adresu e-pošte ili broj telefona i ono što ste napisali. Te podatke koristimo samo da vam odgovorimo i dogovorimo boravak. Pravna osnova je priprema ugovora na vaš zahtjev (članak 6. stavak 1. točka b Opće uredbe o zaštiti podataka).',
+          'Upite koji ne završe rezervacijom brišemo nakon godinu dana. WhatsApp je usluga tvrtke Meta i za njega vrijede njezina pravila o privatnosti.',
+        ],
+      },
+      {
+        title: 'Prijava gostiju',
+        paragraphs: [
+          'Propisi nas obvezuju da svakog gosta prijavimo u sustav eVisitor. Za prijavu trebamo podatke iz vaše osobne iskaznice ili putovnice. Pravna osnova je zakonska obveza (članak 6. stavak 1. točka c Opće uredbe).',
+        ],
+      },
+      {
+        title: 'Karta',
+        paragraphs: [
+          'Karta na stranici Lokacija učitava se tek kad pritisnete gumb. Tada vaš preglednik šalje IP adresu zakladi OpenStreetMap Foundation, koja kartu poslužuje. Njezina pravila o privatnosti su na osmfoundation.org/wiki/Privacy_Policy.',
+        ],
+      },
+      {
+        title: 'Vaša prava',
+        paragraphs: [
+          'Možete tražiti uvid u svoje podatke, njihov ispravak ili brisanje, ograničenje obrade i prijenos podataka, a obradi možete i prigovoriti. Pišite na {email}.',
+          'Pritužbu možete podnijeti Agenciji za zaštitu osobnih podataka (azop.hr).',
+        ],
+      },
+    ],
+    photosTitle: 'Fotografije',
+    photosNote: 'Fotografije na ovoj demo stranici su ilustracije i ne prikazuju stvarni smještaj.',
+  },
   places: {
     beach: 'Plaža',
     bakery: 'Pekara',

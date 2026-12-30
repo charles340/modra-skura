@@ -162,6 +162,10 @@ type Site = {
   demo: boolean;
   // Asks search engines to stay away. Set to false when a client site goes live.
   noindex: boolean;
+  // The privacy page shows a 'template' warning until this is true
+  privacyReviewed: boolean;
+  // Day the privacy text was last changed, as YYYY-MM-DD
+  privacyUpdated: string;
   currency: string;
   checkIn: string;
   checkOut: string;
@@ -184,6 +188,8 @@ export const site = {
   url: 'https://modra-skura.example',
   demo: true,
   noindex: true,
+  privacyReviewed: false,
+  privacyUpdated: '2026-12-30',
   currency: 'EUR',
   checkIn: '15:00',
   checkOut: '10:00',

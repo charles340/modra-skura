@@ -176,6 +176,55 @@ export const en: Dictionary = {
       },
     ],
   },
+  privacy: {
+    description: 'What this website records and how we handle enquiries.',
+    templateNote: 'Template. This text has to be reviewed and adapted for each client before the site goes live.',
+    updated: 'Last changed: {date}',
+    sections: [
+      {
+        title: 'Who handles your data',
+        paragraphs: [
+          'The controller is {name}, {address}. For any question about personal data, write to {email}.',
+        ],
+      },
+      {
+        title: 'What the website records',
+        paragraphs: [
+          'This website uses no cookies and no visitor tracking. Fonts and photos load from the same server as the pages.',
+          'The server that hosts the website records the IP address, the time and the address of each page opened. These logs are kept for security and for fixing faults.',
+        ],
+      },
+      {
+        title: 'Enquiries',
+        paragraphs: [
+          'The enquiry form sends no data from this website. It opens your email app or WhatsApp with the message written, and you send it yourself.',
+          'Once your message arrives we have your name, your email address or phone number, and what you wrote. We use these only to answer you and to arrange your stay. The legal basis is preparing a contract at your request (Article 6(1)(b) of the General Data Protection Regulation).',
+          'We delete enquiries that do not lead to a booking after one year. WhatsApp is a Meta service and its own privacy terms apply to it.',
+        ],
+      },
+      {
+        title: 'Guest registration',
+        paragraphs: [
+          'Croatian law requires us to register every guest in the eVisitor system. For that we need the details from your identity card or passport. The legal basis is a legal obligation (Article 6(1)(c) of the Regulation).',
+        ],
+      },
+      {
+        title: 'Map',
+        paragraphs: [
+          'The map on the Location page loads only when you press the button. Your browser then sends your IP address to the OpenStreetMap Foundation, which serves the map. Its privacy policy is at osmfoundation.org/wiki/Privacy_Policy.',
+        ],
+      },
+      {
+        title: 'Your rights',
+        paragraphs: [
+          'You can ask to see your data, have it corrected or deleted, have its use restricted or receive a copy, and you can object to its use. Write to {email}.',
+          'You can lodge a complaint with the Croatian Personal Data Protection Agency (azop.hr).',
+        ],
+      },
+    ],
+    photosTitle: 'Photos',
+    photosNote: 'The photos on this demo website are illustrations and do not show a real property.',
+  },
   places: {
     beach: 'Beach',
     bakery: 'Bakery',

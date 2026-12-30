@@ -114,6 +114,16 @@ export type Dictionary = {
     gettingHereTitle: string;
     gettingHere: { title: string; text: string }[];
   };
+  // A template, not legal advice. {name}, {address} and {email} come from the site config.
+  privacy: {
+    description: string;
+    templateNote: string;
+    updated: string;
+    sections: { title: string; paragraphs: string[] }[];
+    photosTitle: string;
+    // Only shown on the demo
+    photosNote: string;
+  };
   places: Record<Place, string>;
   // The blue band above the footer
   enquiryBand: { title: string; text: string };
