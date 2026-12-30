@@ -29,6 +29,10 @@
     text-underline-offset: 0.25em;
   }
 
+  picture {
+    display: block;
+  }
+
   :focus-visible {
     outline: 3px solid var(--focus, var(--color-paint));
     outline-offset: 3px;
@@ -56,6 +60,101 @@
       var(--color-paint) 0 10px,
       var(--color-paint-dark) 10px 12px
     );
+  }
+
+  /* A photo with an open shutter on each side */
+  .shutters {
+    display: flex;
+    gap: 3px;
+    overflow: hidden;
+    border-radius: 4px;
+    background: var(--color-stone);
+
+    & > .slats {
+      flex: 0 0 34px;
+
+      @media (min-width: 48rem) {
+        flex-basis: 64px;
+      }
+    }
+
+    & img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      background: var(--color-slot);
+    }
+
+    & > picture {
+      flex: 1;
+      min-width: 0;
+    }
+  }
+
+  /* The number of guests, drawn like an enamel house number */
+  .plate {
+    display: flex;
+    flex: 0 0 3.75rem;
+    align-items: center;
+    justify-content: center;
+    height: 3.75rem;
+    border-radius: 8px;
+    background: var(--color-paint);
+    color: var(--color-white);
+    font-family: var(--font-display);
+    font-size: 1.875rem;
+    font-weight: 700;
+    outline: 1.5px solid var(--color-stone);
+    outline-offset: -6px;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    padding: 0.5rem 1.375rem;
+    border-radius: 6px;
+    background: var(--color-paint);
+    color: var(--color-white);
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      background: var(--color-paint-dark);
+    }
+  }
+
+  .button-sun {
+    background: var(--color-sun);
+    color: var(--color-ink);
+
+    &:hover {
+      background: var(--color-white);
+    }
+  }
+
+  .text-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--color-paint-dark);
+    font-weight: 600;
+    text-decoration: underline;
+  }
+
+  /* Rows with a blue rule on top: distances, things included, facts */
+  .rows {
+    border-top: 2px solid var(--color-paint);
+
+    & > * {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 0.75rem;
+      padding-block: 0.7rem;
+      border-bottom: 1px solid var(--color-line);
+    }
   }
 
   /* Put this on blue sections so the focus ring stays visible */

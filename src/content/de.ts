@@ -24,6 +24,37 @@ export const de: Dictionary = {
     place: 'Baška, Insel Krk',
     title: 'Drei Apartments, 200 Meter vom Meer',
     intro: 'Für zwei, vier oder sechs Gäste. Zum Strand gehen Sie drei Minuten bergab.',
+    allApartments: 'Alle Apartments',
+    welcome: {
+      title: 'Willkommen',
+      text: 'Wir führen das Haus selbst. Wir empfangen Sie an der Tür und zeigen Ihnen, wo Sie parken. Wir sagen Ihnen auch, in welcher Bäckerei das Brot um neun ausverkauft ist.',
+      signature: 'Ihre Gastgeber',
+    },
+    apartmentsIntro: 'Drei Apartments in einem Haus, jedes mit eigenem Eingang.',
+    nearbyTitle: 'In der Nähe',
+    includedTitle: 'Im Preis inbegriffen',
+    included: ['Ein Parkplatz im Hof', 'Klimaanlage und WLAN', 'Bettwäsche und Handtücher', 'Kurtaxe'],
+  },
+  common: {
+    enquire: 'Anfrage senden',
+    forGuests: { one: 'für {n} Gast', other: 'für {n} Gäste' },
+    fromPrice: 'ab {price} pro Nacht',
+  },
+  apartments: {
+    attic: { name: 'Dachgeschoss', feature: 'Balkon mit Meerblick' },
+    'first-floor': { name: 'Erster Stock', feature: 'zwei Schlafzimmer' },
+    'ground-floor': { name: 'Erdgeschoss', feature: 'Terrasse und Garten' },
+  },
+  places: {
+    beach: 'Strand',
+    bakery: 'Bäckerei',
+    shop: 'Lebensmittelgeschäft',
+    bus: 'Bushaltestelle',
+    airport: 'Flughafen Rijeka',
+  },
+  enquiryBand: {
+    title: 'Fragen Sie nach freien Terminen',
+    text: 'Nennen Sie uns Ihre Reisedaten und die Zahl der Gäste. Wir antworten per E-Mail oder WhatsApp.',
   },
   photoAlt: {
     bay: 'Türkisfarbene Bucht unter kahlen Hügeln bei Baška',

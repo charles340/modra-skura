@@ -11,7 +11,7 @@ export function Footer({ locale, t }: Props) {
   const { contact } = site;
 
   return (
-    <footer className="mt-16 border-t border-line">
+    <footer className="border-t border-line">
       <div className="wrap flex flex-col gap-3 py-8 text-[0.95rem]">
         <address className="flex flex-col not-italic">
           <a href={`mailto:${contact.email}`} className={linkClass}>

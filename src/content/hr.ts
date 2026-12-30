@@ -24,6 +24,37 @@ export const hr: Dictionary = {
     place: 'Baška, otok Krk',
     title: 'Tri apartmana, 200 metara od mora',
     intro: 'Za dvoje, četvero ili šestero gostiju. Do plaže se spuštate pješice za tri minute.',
+    allApartments: 'Svi apartmani',
+    welcome: {
+      title: 'Dobro došli',
+      text: 'Kuću vodimo sami. Dočekat ćemo vas na vratima i pokazati gdje se parkira. Reći ćemo vam i u kojoj se pekari kruh rasproda do devet.',
+      signature: 'Vaši domaćini',
+    },
+    apartmentsIntro: 'Tri apartmana u istoj kući, svaki sa svojim ulazom.',
+    nearbyTitle: 'U blizini',
+    includedTitle: 'Uključeno u cijenu',
+    included: ['Parkirno mjesto u dvorištu', 'Klima-uređaj i Wi-Fi', 'Posteljina i ručnici', 'Boravišna pristojba'],
+  },
+  common: {
+    enquire: 'Pošaljite upit',
+    forGuests: { one: 'za {n} gosta', few: 'za {n} gosta', other: 'za {n} gostiju' },
+    fromPrice: 'od {price} na noć',
+  },
+  apartments: {
+    attic: { name: 'Potkrovlje', feature: 'balkon s pogledom na more' },
+    'first-floor': { name: 'Prvi kat', feature: 'dvije spavaće sobe' },
+    'ground-floor': { name: 'Prizemlje', feature: 'terasa i vrt' },
+  },
+  places: {
+    beach: 'Plaža',
+    bakery: 'Pekara',
+    shop: 'Trgovina',
+    bus: 'Autobusna stanica',
+    airport: 'Zračna luka Rijeka',
+  },
+  enquiryBand: {
+    title: 'Pitajte za slobodne termine',
+    text: 'Javite nam datume i broj gostiju, a mi odgovaramo e-poštom ili na WhatsAppu.',
   },
   photoAlt: {
     bay: 'Tirkizna uvala podno golih brda u blizini Baške',

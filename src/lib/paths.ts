@@ -5,6 +5,8 @@ export const paths = {
   apartments: (locale: Locale) => `/${locale}/#apartments`,
   apartment: (locale: Locale, id: ApartmentId) => `/${locale}/apartments/${id}/`,
   location: (locale: Locale) => `/${locale}/location/`,
-  contact: (locale: Locale) => `/${locale}/contact/`,
+  // With an apartment the enquiry form opens with it already chosen
+  contact: (locale: Locale, apartment?: ApartmentId) =>
+    `/${locale}/contact/${apartment ? `?apartment=${apartment}` : ''}`,
   privacy: (locale: Locale) => `/${locale}/privacy/`,
 };

@@ -24,6 +24,37 @@ export const en: Dictionary = {
     place: 'Baška, island of Krk',
     title: 'Three apartments, 200 metres from the sea',
     intro: 'For two, four or six guests. The beach is a three-minute walk downhill.',
+    allApartments: 'All apartments',
+    welcome: {
+      title: 'Welcome',
+      text: 'We run the house ourselves. We will meet you at the door and show you where to park. We will also tell you which bakery sells out of bread by nine.',
+      signature: 'Your hosts',
+    },
+    apartmentsIntro: 'Three apartments in one house, each with its own entrance.',
+    nearbyTitle: 'Nearby',
+    includedTitle: 'Included in the price',
+    included: ['A parking space in the yard', 'Air conditioning and Wi-Fi', 'Bed linen and towels', 'Tourist tax'],
+  },
+  common: {
+    enquire: 'Send an enquiry',
+    forGuests: { one: 'for {n} guest', other: 'for {n} guests' },
+    fromPrice: 'from {price} a night',
+  },
+  apartments: {
+    attic: { name: 'Attic', feature: 'balcony with a sea view' },
+    'first-floor': { name: 'First floor', feature: 'two bedrooms' },
+    'ground-floor': { name: 'Ground floor', feature: 'terrace and garden' },
+  },
+  places: {
+    beach: 'Beach',
+    bakery: 'Bakery',
+    shop: 'Grocery shop',
+    bus: 'Bus stop',
+    airport: 'Rijeka Airport',
+  },
+  enquiryBand: {
+    title: 'Ask about free dates',
+    text: 'Tell us your dates and the number of guests. We reply by email or on WhatsApp.',
   },
   photoAlt: {
     bay: 'Turquoise bay below bare hills near Baška',
