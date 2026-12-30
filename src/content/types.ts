@@ -71,6 +71,40 @@ export type Dictionary = {
   nights: Plural;
   beds: Record<BedType, Plural>;
   amenities: Record<Amenity, string>;
+  contact: {
+    intro: string;
+    formTitle: string;
+    formNote: string;
+    fields: {
+      apartment: string;
+      arrival: string;
+      departure: string;
+      guests: string;
+      name: string;
+      message: string;
+    };
+    sendEmail: string;
+    sendWhatsApp: string;
+    // Shown under a field. {from}, {to}, {nights} and {forGuests} are filled in from the config.
+    errors: {
+      arrivalMissing: string;
+      arrivalPast: string;
+      closed: string;
+      departureMissing: string;
+      departureBeforeArrival: string;
+      tooShort: string;
+      guestsMissing: string;
+      tooManyGuests: string;
+      nameMissing: string;
+    };
+    sent: { email: string; whatsapp: string; fallback: string };
+    // The start of the message the form writes for the visitor
+    message: { subject: string; greeting: string };
+    directTitle: string;
+    email: string;
+    phone: string;
+    address: string;
+  };
   location: {
     intro: string;
     distancesTitle: string;

@@ -16,12 +16,17 @@ export function price(locale: Locale, amount: number) {
   }).format(amount);
 }
 
-// Turns a period from the config into '1. travnja – 31. svibnja'
-export function period(locale: Locale, { from, to }: { from: string; to: string }) {
-  const format = new Intl.DateTimeFormat(localeTags[locale], { day: 'numeric', month: 'long', timeZone: 'UTC' });
+// '07-01' -> '1. srpnja'. The config writes days without a year.
+export function dayMonth(locale: Locale, monthDay: string) {
   // The year is not shown, any one will do
-  const date = (monthDay: string) => new Date(`2001-${monthDay}T00:00:00Z`);
-  return `${format.format(date(from))} – ${format.format(date(to))}`;
+  return new Intl.DateTimeFormat(localeTags[locale], { day: 'numeric', month: 'long', timeZone: 'UTC' }).format(
+    new Date(`2001-${monthDay}T00:00:00Z`),
+  );
+}
+
+// '2027-07-12' -> '12. srpnja 2027.'
+export function longDate(locale: Locale, isoDate: string) {
+  return new Intl.DateTimeFormat(localeTags[locale], { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(isoDate));
 }
 
 // 200 -> '200 m', 45000 -> '45 km'

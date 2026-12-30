@@ -134,6 +134,49 @@
     }
   }
 
+  /* The second choice next to a blue button */
+  .button-plain {
+    background: none;
+    color: var(--color-paint-dark);
+    box-shadow: inset 0 0 0 2px var(--color-paint);
+
+    &:hover {
+      background: var(--color-stone);
+    }
+  }
+
+  /* A label with its input and, when needed, an error under it */
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+
+    & label {
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+
+    & :is(input, select, textarea) {
+      width: 100%;
+      min-height: 3rem;
+      padding: 0.6rem 0.75rem;
+      border: 1.5px solid var(--color-muted);
+      border-radius: 6px;
+      background: var(--color-white);
+    }
+
+    & [aria-invalid='true'] {
+      border-color: var(--color-error);
+      border-width: 2px;
+    }
+
+    & .error {
+      color: var(--color-error);
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+  }
+
   .text-link {
     display: inline-flex;
     align-items: center;

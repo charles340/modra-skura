@@ -5,7 +5,7 @@ import { EnquiryBand } from '@/components/EnquiryBand';
 import { Gallery } from '@/components/Gallery';
 import { apartments, seasons, site } from '@/config/site';
 import { getDictionary } from '@/content';
-import { period, plural, price } from '@/lib/format';
+import { dayMonth, plural, price } from '@/lib/format';
 import { readLocale } from '@/lib/i18n';
 import { paths } from '@/lib/paths';
 
@@ -119,7 +119,7 @@ export default async function ApartmentPage(props: Props) {
                     {t.seasons[season.id]}
                     {season.periods.map((dates) => (
                       <span key={dates.from} className="block text-[0.95rem] font-normal text-muted">
-                        {period(locale, dates)}
+                        {dayMonth(locale, dates.from)} – {dayMonth(locale, dates.to)}
                       </span>
                     ))}
                   </th>
