@@ -2,6 +2,8 @@
 // the business, its apartments, prices and contact details.
 // The words visitors read are in src/content, one file per language.
 
+import type { PhotoId } from './photos';
+
 export const locales = ['hr', 'en', 'de'] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = 'hr';
@@ -78,6 +80,8 @@ type Apartment = {
   amenities: readonly Amenity[];
   pricePerNight: Record<SeasonId, number>;
   minNights: Record<SeasonId, number>;
+  // The first photo is the one on the home page
+  photos: readonly PhotoId[];
 };
 
 export const apartments = [
@@ -91,6 +95,7 @@ export const apartments = [
     amenities: ['seaView', 'balcony', 'airConditioning', 'wifi', 'kitchen', 'tv', 'bedLinen', 'parking'],
     pricePerNight: { low: 60, mid: 75, high: 95 },
     minNights: { low: 3, mid: 4, high: 7 },
+    photos: ['attic-bedroom', 'attic-bed'],
   },
   {
     id: 'first-floor',
@@ -115,6 +120,7 @@ export const apartments = [
     ],
     pricePerNight: { low: 95, mid: 115, high: 145 },
     minNights: { low: 3, mid: 4, high: 7 },
+    photos: ['first-floor-living', 'first-floor-bedroom', 'first-floor-kitchen'],
   },
   {
     id: 'ground-floor',
@@ -142,6 +148,7 @@ export const apartments = [
     ],
     pricePerNight: { low: 130, mid: 160, high: 210 },
     minNights: { low: 3, mid: 5, high: 7 },
+    photos: ['ground-floor-living', 'ground-floor-kitchen', 'ground-floor-bedroom'],
   },
 ] as const satisfies readonly Apartment[];
 

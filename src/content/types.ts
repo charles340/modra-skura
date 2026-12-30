@@ -1,6 +1,8 @@
 // The shape every language file has to fill in.
 // Add a key here and TypeScript points at each language that still lacks it.
 
+import type { PhotoId } from '@/config/photos';
+
 export type Dictionary = {
   meta: {
     // Browser tab and search results
@@ -27,4 +29,6 @@ export type Dictionary = {
     title: string;
     intro: string;
   };
+  // What each photo shows, for people who cannot see it
+  photoAlt: Record<PhotoId, string>;
 };

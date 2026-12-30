@@ -25,4 +25,17 @@ export const hr: Dictionary = {
     title: 'Tri apartmana, 200 metara od mora',
     intro: 'Za dvoje, četvero ili šestero gostiju. Do plaže se spuštate pješice za tri minute.',
   },
+  photoAlt: {
+    bay: 'Tirkizna uvala podno golih brda u blizini Baške',
+    valley: 'Pogled niz kamenitu dolinu prema moru i kopnu',
+    beach: 'Šljunčana plaža sa stablom i česmom s pitkom vodom',
+    'attic-bedroom': 'Spavaća soba s bračnim krevetom i otvorenim prozorom',
+    'attic-bed': 'Krevet s drvenim uzglavljem i sivom posteljinom',
+    'first-floor-living': 'Dnevni boravak s plavom sofom, televizorom i parketom',
+    'first-floor-bedroom': 'Spavaća soba s bijelim krevetom uz prozor',
+    'first-floor-kitchen': 'Bijela kuhinja sa šankom i dvije barske stolice',
+    'ground-floor-living': 'Dnevni boravak sa sivom sjedećom garniturom i staklenim vratima',
+    'ground-floor-bedroom': 'Spavaća soba s bračnim krevetom i ljubičastim zavjesama',
+    'ground-floor-kitchen': 'Velika bijela kuhinja s otokom i tri stolice',
+  },
 };

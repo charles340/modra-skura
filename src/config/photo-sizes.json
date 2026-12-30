@@ -1,0 +1,112 @@
+{
+  "attic-bed": {
+    "width": 1920,
+    "height": 1536,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "attic-bedroom": {
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "bay": {
+    "width": 1920,
+    "height": 1436,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "beach": {
+    "width": 1920,
+    "height": 2567,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "first-floor-bedroom": {
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "first-floor-kitchen": {
+    "width": 1920,
+    "height": 1275,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "first-floor-living": {
+    "width": 1920,
+    "height": 1281,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "ground-floor-bedroom": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "ground-floor-kitchen": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "ground-floor-living": {
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  },
+  "valley": {
+    "width": 1920,
+    "height": 1436,
+    "widths": [
+      480,
+      800,
+      1200,
+      1600
+    ]
+  }
+}
