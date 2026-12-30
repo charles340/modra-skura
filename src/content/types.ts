@@ -127,6 +127,7 @@ export type Dictionary = {
   places: Record<Place, string>;
   // The blue band above the footer
   enquiryBand: { title: string; text: string };
+  notFound: { title: string; home: string };
   // What each photo shows, for people who cannot see it
   photoAlt: Record<PhotoId, string>;
 };

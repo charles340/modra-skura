@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ApartmentCard } from '@/components/ApartmentCard';
 import { EnquiryBand } from '@/components/EnquiryBand';
@@ -6,7 +7,12 @@ import { apartments, site } from '@/config/site';
 import { getDictionary } from '@/content';
 import { distance } from '@/lib/format';
 import { readLocale, type LocaleParams } from '@/lib/i18n';
+import { alternates } from '@/lib/metadata';
 import { paths } from '@/lib/paths';
+
+export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
+  return { alternates: alternates(await readLocale(params), paths.home) };
+}
 
 export default async function HomePage({ params }: LocaleParams) {
   const locale = await readLocale(params);

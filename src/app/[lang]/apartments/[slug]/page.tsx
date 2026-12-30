@@ -7,6 +7,7 @@ import { apartments, seasons, site } from '@/config/site';
 import { getDictionary } from '@/content';
 import { dayMonth, plural, price } from '@/lib/format';
 import { readLocale } from '@/lib/i18n';
+import { alternates } from '@/lib/metadata';
 import { paths } from '@/lib/paths';
 
 type Props = { params: Promise<{ lang: string; slug: string }> };
@@ -33,6 +34,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   return {
     title: `${name}, ${plural(locale, apartment.guests, t.common.forGuests)}`,
     description,
+    alternates: alternates(locale, (other) => paths.apartment(other, apartment.id)),
   };
 }
 

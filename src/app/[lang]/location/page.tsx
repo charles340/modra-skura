@@ -6,14 +6,22 @@ import { site } from '@/config/site';
 import { getDictionary } from '@/content';
 import { distance } from '@/lib/format';
 import { readLocale, type LocaleParams } from '@/lib/i18n';
+import { alternates } from '@/lib/metadata';
+import { paths } from '@/lib/paths';
 
 // Walking times are shown for places closer than this
 const walkableMetres = 1500;
 const metresPerMinute = 80;
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
-  const t = getDictionary(await readLocale(params));
-  return { title: t.nav.location, description: t.location.intro };
+  const locale = await readLocale(params);
+  const t = getDictionary(locale);
+
+  return {
+    title: t.nav.location,
+    description: t.location.intro,
+    alternates: alternates(locale, paths.location),
+  };
 }
 
 export default async function LocationPage({ params }: LocaleParams) {

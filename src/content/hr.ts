@@ -240,6 +240,10 @@ export const hr: Dictionary = {
     title: 'Pitajte za slobodne termine',
     text: 'Javite nam datume i broj gostiju, a mi odgovaramo e-poštom ili na WhatsAppu.',
   },
+  notFound: {
+    title: 'Stranica nije pronađena',
+    home: 'Na početnu stranicu',
+  },
   photoAlt: {
     bay: 'Tirkizna uvala podno golih brda u blizini Baške',
     valley: 'Pogled niz kamenitu dolinu prema moru i kopnu',

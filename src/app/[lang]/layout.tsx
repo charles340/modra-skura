@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
-import { locales, site } from '@/config/site';
+import { localeTags, locales, site } from '@/config/site';
 import { getDictionary } from '@/content';
 import { readLocale, type LocaleParams } from '@/lib/i18n';
 import '../globals.css';
@@ -14,7 +14,8 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
-  const t = getDictionary(await readLocale(params));
+  const locale = await readLocale(params);
+  const t = getDictionary(locale);
 
   return {
     metadataBase: new URL(site.url),
@@ -24,6 +25,12 @@ export async function generateMetadata({ params }: LocaleParams): Promise<Metada
     },
     description: t.meta.description,
     robots: site.noindex ? { index: false, follow: false } : undefined,
+    openGraph: {
+      type: 'website',
+      siteName: site.name,
+      locale: localeTags[locale].replace('-', '_'),
+      images: [{ url: '/share.jpg', width: 1200, height: 630, alt: t.photoAlt.bay }],
+    },
   };
 }
 

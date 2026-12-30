@@ -236,6 +236,10 @@ export const de: Dictionary = {
     title: 'Fragen Sie nach freien Terminen',
     text: 'Nennen Sie uns Ihre Reisedaten und die Zahl der Gäste. Wir antworten per E-Mail oder WhatsApp.',
   },
+  notFound: {
+    title: 'Seite nicht gefunden',
+    home: 'Zur Startseite',
+  },
   photoAlt: {
     bay: 'Türkisfarbene Bucht unter kahlen Hügeln bei Baška',
     valley: 'Blick durch ein steiniges Tal auf das Meer und das Festland',

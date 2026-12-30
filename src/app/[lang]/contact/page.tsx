@@ -3,10 +3,18 @@ import { EnquiryForm } from '@/components/EnquiryForm';
 import { site } from '@/config/site';
 import { getDictionary } from '@/content';
 import { readLocale, type LocaleParams } from '@/lib/i18n';
+import { alternates } from '@/lib/metadata';
+import { paths } from '@/lib/paths';
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
-  const t = getDictionary(await readLocale(params));
-  return { title: t.nav.contact, description: t.contact.intro };
+  const locale = await readLocale(params);
+  const t = getDictionary(locale);
+
+  return {
+    title: t.nav.contact,
+    description: t.contact.intro,
+    alternates: alternates(locale, paths.contact),
+  };
 }
 
 export default async function ContactPage({ params }: LocaleParams) {

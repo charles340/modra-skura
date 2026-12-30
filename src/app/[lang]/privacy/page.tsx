@@ -4,10 +4,18 @@ import { site } from '@/config/site';
 import { getDictionary } from '@/content';
 import { longDate } from '@/lib/format';
 import { readLocale, type LocaleParams } from '@/lib/i18n';
+import { alternates } from '@/lib/metadata';
+import { paths } from '@/lib/paths';
 
 export async function generateMetadata({ params }: LocaleParams): Promise<Metadata> {
-  const t = getDictionary(await readLocale(params));
-  return { title: t.nav.privacy, description: t.privacy.description };
+  const locale = await readLocale(params);
+  const t = getDictionary(locale);
+
+  return {
+    title: t.nav.privacy,
+    description: t.privacy.description,
+    alternates: alternates(locale, paths.privacy),
+  };
 }
 
 export default async function PrivacyPage({ params }: LocaleParams) {

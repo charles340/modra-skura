@@ -236,6 +236,10 @@ export const en: Dictionary = {
     title: 'Ask about free dates',
     text: 'Tell us your dates and the number of guests. We reply by email or on WhatsApp.',
   },
+  notFound: {
+    title: 'Page not found',
+    home: 'Go to the home page',
+  },
   photoAlt: {
     bay: 'Turquoise bay below bare hills near Baška',
     valley: 'View down a stony valley to the sea and the mainland',
